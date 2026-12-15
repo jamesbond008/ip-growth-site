@@ -9,6 +9,12 @@
 - GitHub Pages：仓库 Settings → Pages → Source 选择 `Deploy from a branch`，分支 `main`、目录 `/ (root)`。
 - 其他平台：直接拖拽本目录或上传压缩包。
 
+## 免费生成在线链接
+
+- Cloudflare Drop（最快，可免注册）：打开 https://www.cloudflare.com/drop/ ，拖入本目录或压缩包，立即获得临时链接；在 60 分钟内点击 Claim 并登录 Cloudflare 即可永久保留。
+- Netlify Drop：打开 https://app.netlify.com/drop ，拖入本目录或压缩包即可发布；免费注册并认领后可长期使用。
+- GitHub Pages：已配置自动部署，推送 `main` 分支即可更新线上页面。
+
 ## 本地预览
 
 ```bash
